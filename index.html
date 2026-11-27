@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YOLU – Good work deserves to be communicated well</title>
+<meta name="description" content="YOLU is an accessible sustainability, impact reporting and communications studio supporting organisations across Africa and beyond.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2250;--or:#F57C1F;--bg:#fff;--ink:#0A2250;--mute:#4A5878;--card:#F3F6FB;--line:#D9E0EE;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#071530;--ink:#F3F6FC;--mute:#A9B6D3;--card:#0E2150;--line:#23386E}}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:800}h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:800}h3{font-size:1.15rem;font-weight:600}
+a{color:inherit}p{margin:0 0 1em;max-width:62ch}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}.sec{padding:56px 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:40}
+.bar{display:flex;align-items:center;gap:14px;height:62px}
+.logo{font:800 1.6rem "Bricolage Grotesque",sans-serif;text-decoration:none;letter-spacing:-.03em}.logo i{color:var(--or);font-style:normal}
+nav{display:flex;gap:4px;margin-left:auto}nav a{padding:8px 10px;border-radius:8px;text-decoration:none;font-weight:500;font-size:.95rem}
+nav a[aria-current=page]{background:var(--navy);color:#fff}
+select,input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.cur{width:auto;padding:7px 8px}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.burger{display:none;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:600;color:var(--ink);cursor:pointer}
+.btn{display:inline-block;background:var(--or);color:var(--navy);font-weight:600;border:0;border-radius:999px;padding:12px 22px;text-decoration:none;cursor:pointer;font-size:1rem}
+.btn.o{background:none;border:2px solid currentColor;color:inherit}.btn.s{padding:8px 16px;font-size:.9rem}
+.hero{background:var(--navy);color:#fff;padding:60px 0 64px}.hero .w{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero p{color:#D5DDF0;font-size:1.1rem}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.mult{background:#fff;color:var(--navy);border-radius:18px;padding:22px}
+.mult .src{background:var(--navy);color:#fff;border-radius:12px;padding:12px 16px;font-weight:600}
+.mult ul{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--or)}
+.mult li{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px dashed #C9D3E8}.mult li:last-child{border:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card.pk{display:flex;flex-direction:column}.card.pk ul{padding-left:18px;margin:0 0 16px;flex:1}
+.price{font:800 1.5rem "Bricolage Grotesque",sans-serif;color:var(--or)}.price small{font:500 .8rem "Instrument Sans";color:var(--mute)}
+.band{background:var(--navy);color:#fff}.band p{color:#D5DDF0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer;font:500 .92rem "Instrument Sans"}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.svc{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:8px;cursor:pointer;color:var(--ink);font:inherit}
+.svc:hover{border-color:var(--or)}.tag{font-size:.8rem;color:var(--mute);display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fnd{background:var(--card);border-radius:16px;padding:22px;margin-bottom:34px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.ov{position:fixed;inset:0;background:rgba(5,14,40,.7);display:grid;place-items:center;padding:16px;z-index:60}
+.dlg{background:var(--bg);border-radius:16px;max-width:520px;width:100%;padding:26px;max-height:90vh;overflow:auto}
+label{display:block;font-weight:600;margin:14px 0 5px;font-size:.92rem}.er{color:#C0392B;font-size:.85rem;margin:4px 0 0}
+.ok{background:#E7F6EC;color:#14532D;border-radius:12px;padding:16px}.bad{background:#FDECEA;color:#7F1D1D;border-radius:12px;padding:16px}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}
+.step{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.step b{flex:none;width:38px;height:38px;border-radius:50%;background:var(--or);color:var(--navy);display:grid;place-items:center}
+footer{background:var(--navy);color:#C5D0EA;padding:36px 0;font-size:.92rem}footer a{margin-right:14px}
+@media(max-width:860px){.burger{display:block}nav{display:none;position:absolute;top:62px;left:0;right:0;background:var(--bg);flex-direction:column;padding:12px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}.cur{margin-left:0}.hero .w,.two{grid-template-columns:1fr}.bar{gap:8px}.logo{margin-right:auto}.burger{margin-left:0}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}}@keyframes pop{from{opacity:0;transform:scale(.96) translateY(8px)}}@keyframes drop{from{opacity:0;transform:translateY(-8px)}}@keyframes pulse{50%{transform:scale(1.4)}}
+main>*{animation:fade .35s both}
+.hero h1{animation:up .7s both}.hero p{animation:up .7s .12s both}.hero .row{animation:up .7s .24s both}.mult{animation:up .8s .3s both}.mult li{animation:up .5s both}.mult li:nth-child(1){animation-delay:.6s}.mult li:nth-child(2){animation-delay:.75s}.mult li:nth-child(3){animation-delay:.9s}
+.logo i{display:inline-block;animation:pulse 2.4s ease-in-out infinite}
+.btn{transition:transform .15s,filter .15s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn:active{transform:none}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease,box-shadow .25s ease,border-color .2s}.rv.in{opacity:1;transform:none}
+.card.rv.in:hover,.svc.rv.in:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(10,34,80,.18)}
+.ov{animation:fade .2s both}.dlg{animation:pop .25s both}.ok{animation:pop .3s both}
+@media(max-width:860px){nav.open{animation:drop .22s both}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1!important;transform:none!important}}
+
+.pn{position:relative;overflow:hidden;color:#0A2250;padding:64px 0 120px;min-height:min(86vh,740px)}
+.lay,.gl,.grain{position:absolute;inset:0}.gl{transition:opacity .77s ease;animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(-2.2%,-1.6%) scale(1.08)}to{transform:translate(2.2%,1.6%) scale(1.08)}}
+.grain{opacity:.18;mix-blend-mode:multiply;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hin{position:relative}
+.pn h1{font:500 clamp(3.1rem,11vw,10rem)/.9 "Inter Tight","Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.032em;margin:0 0 .22em}
+.slot{display:inline-flex;align-items:center}
+.ic{display:inline-block;width:1em;height:1em;margin-right:.1em;animation:icw 2s both}.ic svg{width:100%;height:100%;display:block;animation:bob 3.6s ease-in-out infinite}
+.wd{display:inline-block;animation:wdw 2s both}
+@keyframes wdw{0%{opacity:0;transform:translateY(.32em) scale(.96);filter:blur(10px);animation-timing-function:cubic-bezier(.2,.7,.2,1)}25%,79%{opacity:1;transform:none;filter:none;animation-timing-function:cubic-bezier(.5,0,.8,.4)}100%{opacity:0;transform:translateY(-.16em);filter:blur(8px)}}
+@keyframes icw{0%,3%{opacity:0;transform:scale(.7) rotate(-14deg)}28%,79%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-.16em)}}
+@keyframes bob{50%{transform:translateY(-3%) rotate(3deg)}}
+.pn .lead{font-size:clamp(1.1rem,2.2vw,1.5rem);max-width:30ch;min-height:3.1em;margin:0 0 6px;opacity:.85;animation:fade .5s both}
+.pn .btn.o{color:#0A2250}.pn .sm{margin:18px 0 0;font-size:.95rem;opacity:.75}
+.strip{position:relative;background:#FBF6EF;color:#0A2250;padding:26px 0 32px}
+.strip svg{position:absolute;left:0;top:-61px;width:100%;height:62px;fill:#FBF6EF;display:block}
+.hint{position:absolute;right:max(20px,4vw);top:-38px;font-size:.9rem;opacity:.5}
+.sin{display:flex;gap:18px 48px;align-items:center;flex-wrap:wrap}
+.tg{font:500 1.7rem/1.1 "Inter Tight","Bricolage Grotesque",sans-serif;letter-spacing:-.02em;max-width:14ch;margin:0}
+.sin div{display:flex;flex-direction:column}.sin b{font:500 2.6rem/1 "Inter Tight","Bricolage Grotesque",sans-serif;letter-spacing:-.03em}.sin span{font-size:.92rem;opacity:.65;max-width:18ch}
+.tc{text-decoration:none;position:relative;overflow:hidden;display:block}.tc .dot{position:absolute;right:-20px;top:-20px;width:90px;height:90px;border-radius:50%;background:var(--tint);opacity:.4}
+.tc ul{padding-left:18px;margin:0 0 12px}.tc .tag{margin-bottom:6px}
+@media(max-width:860px){.hint{display:none}.pn{padding-bottom:90px}}
+
+.ic svg{filter:drop-shadow(0 .035em .045em rgba(10,34,80,.35))}
+.stp{display:flex;gap:8px;list-style:none;padding:0;margin:20px 0;flex-wrap:wrap}.stp li{flex:1;min-width:130px;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:.9rem;color:var(--mute);transition:all .3s}
+.stp li.on{background:var(--navy);color:#fff;border-color:var(--navy)}.stp li.dn{border-color:var(--or);color:var(--ink)}
+.stu .pnl{animation:fade .35s both}.stu .row{margin-top:14px}
+.wavebox{background:var(--navy);border-radius:16px;padding:18px;color:#fff}.wavebox canvas{width:100%;height:80px;display:block}.tm{font:600 2rem "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin-top:6px}
+.ldr{display:flex;gap:6px;align-items:flex-end;height:48px;margin:14px 0}.ldr i{width:8px;height:10px;background:var(--or);border-radius:4px;animation:eq 1s ease-in-out infinite}.ldr i:nth-child(2){animation-delay:.12s}.ldr i:nth-child(3){animation-delay:.24s}.ldr i:nth-child(4){animation-delay:.36s}.ldr i:nth-child(5){animation-delay:.48s}
+@keyframes eq{0%,100%{height:10px}50%{height:46px}}
+.demo{background:#FFF3E6;color:#7A3B05;border:1px solid var(--or);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.92rem}
+.sl{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}.sg{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+video{max-width:320px;width:100%;border-radius:14px;background:#000}.bar2{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar2>i{display:block;height:100%;background:var(--or);transition:width .2s}
+.btn:disabled{opacity:.5;cursor:not-allowed}textarea{resize:vertical}
+nav a{padding:8px 9px}
+
+.scn{position:absolute;right:0;bottom:-24px;height:340px;width:46%;pointer-events:none;z-index:0}
+.hin>*:not(.scn){position:relative;z-index:1}
+@media(max-width:860px){.scn{position:relative;width:100%;height:270px;bottom:auto;margin-top:14px}}
+</style></head>
+<body><div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const {useState,useEffect,useRef}=React;const html=htm.bind((t,p,...c)=>{if(p&&typeof p.style==="string"){p={...p,style:Object.fromEntries(p.style.split(";").filter(r=>r.includes(":")).map(r=>{const i=r.indexOf(":");return[r.slice(0,i).trim().replace(/-./g,m=>m[1].toUpperCase()),r.slice(i+1).trim()]}))}}return React.createElement(t,p,...c)});
+/* ===== EDIT HERE: contact details, form endpoint, exchange rates (NGN per 1 unit) ===== */
+const CONFIG={email:"",whatsapp:"2348081418011",formEndpoint:"https://formsubmit.co/ajax/yolultd@gmail.com" /* main inbox */,formCc:"afolakunmi7@gmail.com" /* copy goes here */,rates:{USD:1,EUR:.92,CAD:1.38,AUD:1.52,ZAR:18,KES:129,GHS:12,BRL:5.2,MXN:18,INR:84,AED:3.67} /* approximate placeholders per 1 USD; refreshed live when the site is hosted */,ukFactor:2.1 /* UK pounds = USD price x this. Higher = higher UK prices */};
+const CURS=[["USD","US dollar"],["GBP","British pound (UK prices)"],["EUR","Euro"],["CAD","Canadian dollar"],["AUD","Australian dollar"],["ZAR","South African rand"],["KES","Kenyan shilling"],["GHS","Ghanaian cedi"],["BRL","Brazilian real"],["MXN","Mexican peso"],["INR","Indian rupee"],["AED","UAE dirham"]];
+const money=(n,c)=>{const v=c==="GBP"?n*CONFIG.ukFactor:n*(CONFIG.rates[c]||1),st=v>=20000?1000:v>=2000?100:v>=200?10:v>=50?5:1,r=Math.round(v/st)*st;try{return new Intl.NumberFormat("en",{style:"currency",currency:c,maximumFractionDigits:0}).format(r)}catch(_){return c+" "+r}};
+/* ===== EDIT HERE: all services and prices (USD). [pillar, name, price, startsFrom] ===== */
+const PILLARS={measure:["Reports & impact","Impact, ESG and sustainability reports.","You share your project details, numbers and documents.","A clear, well-structured report or story you can share."],communicate:["Email & publishing","Newsletters, email campaigns, blogs and press.","You tell us your goals and audience, and share anything you already have.","Written, designed and set-up emails and articles, ready to send or publish."],transform:["Reuse your content","Turn what you already have into more posts.","You share a voice note, video, podcast, report or article.","Finished posts and clips, captioned and ready to share."],create:["Video & design","Short videos, graphics and storytelling.","You share the topic, your logo and colours, and any footage.","Edited videos, designed graphics and written scripts in the agreed formats."],outreach:["Outreach","Cold DMs and cold emails that start conversations.","You provide your offer, your target audience and your goals.","Researched prospects, written messages and set-up sequences, sent for you if you want. We follow platform rules and data-protection law, and results depend on your offer and audience, so we do not guarantee replies or sales."]};
+const S=[
+["measure","ESG reporting readiness assessment",80],["measure","Project impact documentation",80],["measure","Impact story writing",40],["measure","Project case study",40],["measure","Sustainability presentation",50],["measure","ESG gap assessment",100,1],["measure","ESG data collection framework",100,1],["measure","Impact report",165,1],["measure","Sustainability report",235,1],["measure","Annual impact report",265,1],
+["communicate","Email marketing consultation",25],["communicate","Newsletter writing and design",35],["communicate","Brevo account setup",40],["communicate","Welcome email sequence (3 emails)",55],["communicate","Email automation",80,1],["communicate","Newsletter management (4 editions a month)",135],["communicate","Press release",25],["communicate","Media kit",50],["communicate","Campaign strategy",100],["communicate","Ghost publication setup",40],["communicate","Ghost articles (4 a month)",105],
+["transform","Voice note to written post",15],["transform","Voice note to carousel (5 slides)",25],["transform","Voice note to short video",30],["transform","Video to carousel",25],["transform","Video to 3 clips",45],["transform","Podcast to 5 clips",65],["transform","Report to 5 social media posts",50],["transform","Article to newsletter",25],["transform","Webinar to 5 clips",65],
+["create","Short video edit (up to 60 seconds)",25],["create","Video subtitles",15],["create","3 short videos",65],["create","10 short videos",215],["create","Carousel (5 slides)",25],["create","Single social media graphic",15],["create","Infographic",25,1],["create","10 social media posts",100],["create","Monthly content calendar",40],["create","Content strategy",80],
+["outreach","Outreach audit and strategy",50],["outreach","Prospect list research (50 contacts)",40],["outreach","Cold email + 2 follow-ups (written)",25],["outreach","Cold email sequence (5 emails)",55],["outreach","Cold DM scripts (3 variations)",25],["outreach","Cold DMs sent for you (100 messages)",65],["outreach","Cold email campaign: setup and sending (up to 200)",80,1]
+].map((s,i)=>({id:i,cat:s[0],name:s[1],price:s[2],from:!!s[3]}));
+const PACKS=[
+["The Small Project",45,"Community initiatives and simple content needs",["Choose one: 1 carousel + caption, 2 graphics + captions, 1 short video edit, or 1 impact story"]],
+["The Content Multiplier",50,"Make one piece of content go further",["1 carousel","1 written social post","1 caption"]],
+["The Story Package",75,"Share a project through story",["1 project story","1 carousel","2 social media posts"]],
+["The Video Clip Pack",65,"Clips from content you already have",["5 short clips from supplied footage","Captions","Vertical formatting"]],
+["The Newsletter Starter",65,"Start emailing your audience",["Basic consultation","Newsletter template","1 newsletter written and designed","Email platform guidance"]],
+["The Report-to-Content Pack",75,"Give your report a second life",["5 social posts from your report","1 carousel","Key messages"]],
+["The Impact Starter",100,"Document and share your results",["Project information review","Impact story","Basic impact summary","3 social media posts"]],
+["The Campaign Starter",145,"Launch with a clear message",["Campaign messaging","5 social creatives","2 short videos","Content direction"]],
+["The Outreach Starter",75,"Start conversations with the right people",["Researched list of 30 prospects","Cold email + 2 follow-ups","3 cold DM script variations"]]
+].map(p=>({name:p[0],price:p[1],for:p[2],items:p[3]}));
+const MONTHLY=[["Content Starter",135,["4 social creatives","2 short videos","2 repurposed pieces","Monthly content plan","Captions"]],["Content & Communications",300,["8 social creatives","4 short videos","4 repurposed pieces","1 newsletter","Content calendar","Ghost publishing support","Monthly review"]],["Impact & Communications Support",535,["12 social creatives","4 short videos","6 repurposed pieces","2 newsletters","Ghost publishing support","Impact storytelling","Campaign support","Monthly report and strategy meeting"]],["Outreach Support",165,["100 personalised cold DMs sent","100 cold emails sent","Prospect research","Reply tracking and follow-ups","Monthly outreach report"]]];
+const TIERS=[["Starter","Individuals, grassroots initiatives, small businesses and early-stage projects.","Accessible fixed prices for clearly defined deliverables."],["Growth","Growing businesses, NGOs, social enterprises and funded projects.","Standard professional rates for fuller deliverables."],["Organisation","Larger businesses, international NGOs, institutions and corporate teams.","Scope-based quotes, set by data, complexity, deadline and volume."]];
+const HAVE=[["A voice note","voice"],["A video","video"],["A YouTube link","video"],["A podcast","podcast"],["A report","report"],["An article","article"],["Project data",""],["A campaign",""],["An idea",""],["Nothing yet",""]];
+const NEED=[["A report",["measure"]],["A carousel",["create","transform"]],["Short videos",["create"]],["Social media content",["create"]],["A newsletter",["communicate"]],["An email campaign",["communicate"]],["An impact story",["measure"]],["Campaign communications",["communicate"]],["A content strategy",["create","communicate"]],["Cold DMs or emails",["outreach"]]];
+const FAQ=[["Who does YOLU work with?","Small businesses, NGOs, social enterprises, climate organisations, community projects, founders and larger institutions, in Africa and internationally."],["Do you work with small organisations?","Yes. Starter prices and small packages exist so limited budgets are not a barrier."],["Can I hire you for just one service?","Yes. Every service in the catalogue can be bought on its own."],["Can you work with content I already have?","Yes. Transform services turn voice notes, videos, podcasts, reports and articles into new content."],["I don’t know which service I need.","Use the service finder on the Services page, or send an inquiry and we will suggest an approach and scope."],["Can I pay in different currencies?","Prices are shown in US dollars, and you can view them in many other currencies using the menu at the top. Other currencies are indicative, and GBP shows separate UK pricing. The currency you pay in is agreed in your quote."],["How many revisions are included?","Each service lists its scope. Revision limits are agreed before work starts, so nothing is open-ended."],["Do you do outreach for me?","Yes. We research prospects, write cold emails and DMs, and can send them for you. We do not guarantee replies or sales, and we follow platform rules and data-protection law."],["Do you offer discounts?","Selected community-led initiatives may be offered reduced-scope options or flexible payment. We do not promise free work or permanent discounts."]];
+const BUDGETS=["Under $50","$50–$150","$150–$300","$300–$600","$600+","Not sure yet"];
+const PAGES=[["home","Home"],["services","Services"],["studio","Studio"],["pricing","Pricing"],["impact","Impact"],["about","About"],["process","Process"],["contact","Contact"]];
+
+const Price=({s,cur})=>html`<span class="price">${s.from?html`<small>from </small>`:""}${money(s.price,cur)}</span>`;
+const find=n=>S.find(s=>s.name===n);
+
+const WORDS=[
+{k:"measure",w:"Reports",d:"Impact, ESG and sustainability reports that show what your work achieved.",t:"#F57C1F",t2:"#C85A0A",bg:["#FFF6EC","#FFE3C6","245,124,31"]},
+{k:"communicate",w:"Newsletters",d:"Newsletters, email campaigns and articles that keep your supporters informed.",t:"#1B3F86",t2:"#0A2250",bg:["#EEF2FA","#D5DFF3","27,63,134"]},
+{k:"transform",w:"Content",d:"Turn a voice note, video, podcast or report into posts you can share today.",t:"#F57C1F",t2:"#C85A0A",bg:["#FFFFFF","#FFEBD6","245,124,31"]},
+{k:"create",w:"Videos",d:"Short videos, carousels and graphics that explain your work in seconds.",t:"#1B3F86",t2:"#0A2250",bg:["#FFFFFF","#DCE5F5","10,34,80"]},
+{k:"outreach",w:"Outreach",d:"Emails and messages to the right people, researched, written and sent for you.",t:"#F57C1F",t2:"#C85A0A",bg:["#FFF3E4","#FFD9B0","245,124,31"]}];
+const ICONS={
+measure:html`<g><rect x="12" y="52" width="22" height="36" rx="9"/><rect x="39" y="30" width="22" height="58" rx="9"/><rect x="66" y="10" width="22" height="78" rx="9"/></g>`,
+communicate:html`<g><path d="M18 14h64a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12H50L28 90V70h-10A12 12 0 0 1 6 58V26A12 12 0 0 1 18 14z"/><rect x="22" y="38" width="9" height="12" rx="4.5" fill="#fff"/><rect x="36" y="28" width="9" height="32" rx="4.5" fill="#fff"/><rect x="50" y="34" width="9" height="20" rx="4.5" fill="#fff"/><rect x="64" y="24" width="9" height="40" rx="4.5" fill="#fff"/></g>`,
+transform:html`<g><rect x="35" y="8" width="30" height="52" rx="15"/><path d="M20 46a30 30 0 0 0 60 0" fill="none" stroke="url(#gl)" stroke-width="9" stroke-linecap="round"/><rect x="45" y="78" width="10" height="14" rx="5"/><path d="M84 18l10 14-16 2z"/></g>`,
+create:html`<g><path d="M48 4C52 34 64 46 92 50 64 54 52 66 48 96 44 66 32 54 4 50 32 46 44 34 48 4z"/><circle cx="82" cy="16" r="7"/><circle cx="18" cy="82" r="5"/></g>`,
+outreach:html`<g><path d="M6 46L94 10 68 92 48 62z"/><path d="M48 62L94 10 38 52z" fill="#fff" opacity=".4"/></g>`};
+const Ic=({k})=>html`<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style=${{stopColor:"var(--tint)"}}/><stop offset="1" style=${{stopColor:"var(--tint2)"}}/></linearGradient></defs><g fill="url(#gl)" stroke="rgba(255,255,255,.6)" stroke-width="2">${ICONS[k]}</g><ellipse cx="32" cy="24" rx="15" ry="6" fill="#fff" opacity=".35" transform="rotate(-25 32 24)"/></svg>`;
+
+function Hero(){const [i,setI]=useState(0);
+useEffect(()=>{if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;const t=setInterval(()=>{if(!document.hidden)setI(x=>(x+1)%WORDS.length)},2000);return()=>clearInterval(t)},[]);
+const W=WORDS[i];
+return html`<section class="pn" style=${{"--tint":W.t,"--tint2":W.t2}}>
+<div class="lay">${WORDS.map((x,j)=>html`<div key=${x.k} class="gl" style=${{opacity:j===i?1:0,background:"radial-gradient(70% 60% at 86% 76%,rgba("+x.bg[2]+",.6),transparent 65%),radial-gradient(60% 55% at 32% 105%,rgba("+x.bg[2]+",.4),transparent 65%),linear-gradient(180deg,"+x.bg[0]+","+x.bg[1]+")"}}></div>`)}</div>
+<div class="grain"></div>
+<div class="w hin"><h1><span class="slot"><span class="ic" key=${"i"+i}><${Ic} k=${W.k}/></span><span class="wd" key=${"w"+i}>${W.w}</span></span><br/>made simple.</h1>
+<p class="lead" key=${"d"+i}>${W.d}</p>
+<div class="row"><a class="btn" href="#studio">Try the Voice Studio</a><a class="btn o" href="#services">Explore our services</a><a class="btn o" href="#contact">Start a project</a></div>
+<p class="sm">A studio that handles your reports, newsletters, content and outreach so you can focus on the work itself. Prices are listed openly.</p><${Scene3D}/></div></section>`}
+
+const Strip=()=>html`<div class="strip"><svg viewBox="0 0 1440 62" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62 H1062 C1092 62 1098 54 1116 34 C1138 9 1146 1 1178 1 H1440 V62 Z"/></svg><span class="hint">↓ Scroll to learn more</span><div class="w sin"><p class="tg">Good work deserves to be communicated well.</p>${[[S.length,"services with prices shown upfront"],[5,"ways we can help"],[CURS.length,"currencies to view prices in"]].map(s=>html`<div key=${s[1]}><b>${s[0]}</b><span>${s[1]}</span></div>`)}</div></div>`;
+
+function Pack({p,cur,pick}){return html`<div class="card pk"><h3>${p.name}</h3><p style="color:var(--mute);margin-bottom:8px">${p.for}</p><div class="price">${money(p.price,cur)}</div><ul>${p.items.map(i=>html`<li key=${i}>${i}</li>`)}</ul><a class="btn s" href="#contact" onClick=${()=>pick(p.name)}>Request this package</a></div>`}
+
+function Home({cur,setCat,pick}){const from=k=>Math.min(...S.filter(s=>s.cat===k).map(s=>s.price));
+const eg={measure:["Impact and sustainability reports","ESG gap assessments","Impact stories and case studies"],communicate:["Newsletters and email campaigns","Brevo and Ghost set-up","Press releases and media kits"],transform:["Voice notes into carousels","Videos into short clips","Reports into social posts"],create:["Short videos and subtitles","Carousels and graphics","Content calendars and strategy"],outreach:["Prospect research","Cold email and DM writing","Sending and reply tracking"]};
+return html`<${Hero}/><${Strip}/>
+<section class="sec"><div class="w"><h2>What YOLU does</h2><p style="font-size:1.15rem">YOLU is a studio for impact reporting and communications. We help businesses, NGOs, startups and founders measure what their work achieves, explain it clearly, and put it in front of the right people. Buy one service on its own, or choose a package.</p>
+<div class="grid" style="margin-top:24px">${WORDS.map((x,n)=>html`<a key=${x.k} class="card tc" href="#services" onClick=${()=>setCat(x.k)} style=${{"--tint":x.t}}><span class="dot"></span><span class="tag">0${n+1}</span><h3>${PILLARS[x.k][0]}</h3><p style="margin:0 0 10px;color:var(--mute)">${x.d}</p><ul>${eg[x.k].map(e=>html`<li key=${e}>${e}</li>`)}</ul><b class="price" style="font-size:1.1rem"><small>from </small>${money(from(x.k),cur)}</b></a>`)}</div></div></section>
+<section class="sec" style="padding-top:0"><div class="w two"><div><h2>Who we work with</h2><p>Organisations of any size, in any country. Prices are listed openly, so you know what to expect before you write to us.</p></div><div><div class="chips">${["Small businesses","Startups","NGOs and nonprofits","Social enterprises","Founders and creators","Corporate sustainability teams","Community projects","Consultants"].map(c=>html`<span key=${c} class="chip" style="cursor:default">${c}</span>`)}</div><p style="color:var(--mute)">Based in Nigeria, working with clients in Africa, the UK, Latin America and beyond. Prices show in US dollars by default. Use the menu at the top to see them in other currencies. UK pounds are priced separately for UK clients.</p></div></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><h2>How it works</h2><div class="grid">${[["Tell us what you have","A voice note, a report, a project or just an idea."],["We agree scope and price","Fixed prices for most services, a quote for bigger work."],["We deliver","Finished work in the formats you agreed, with a review round."]].map((s,n)=>html`<div class="card" key=${s[0]}><span class="tag">Step ${n+1}</span><h3>${s[0]}</h3><p style="margin:0;color:var(--mute)">${s[1]}</p></div>`)}</div><p style="margin-top:14px"><a href="#process"><b>See the full process and FAQ</b></a></p></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><h2>Packages with a fixed scope and price</h2><div class="grid">${PACKS.slice(1,4).map(p=>html`<${Pack} key=${p.name} p=${p} cur=${cur} pick=${pick}/>`)}</div><p style="margin-top:18px"><a href="#pricing"><b>See all packages and monthly support</b></a></p></div></section>
+<section class="band sec"><div class="w two"><div><h2>Hiring YOLU also supports work on the ground.</h2></div><div><p>Each year, YOLU donates to young changemakers in Africa and Latin America for education support, advocacy and impact work in their own communities. We also take part in this work ourselves.</p><a class="btn" href="#impact">Read how it works</a></div></div></section>`}
+
+function Finder({go}){const [h,setH]=useState(null);const [n,setN]=useState(null);
+const res=(n!=null||h!=null)?S.filter(s=>(n!=null&&NEED[n][1].includes(s.cat))||(h!=null&&HAVE[h][1]&&s.name.toLowerCase().includes(HAVE[h][1]))).slice(0,8):[];
+return html`<div class="fnd"><h2 style="font-size:1.4rem">Not sure where to start?</h2><p style="color:var(--mute)">Pick what you have and what you need.</p>
+<b>What do you have?</b><div class="chips" style="margin-top:8px">${HAVE.map((x,i)=>html`<button key=${x[0]} class="chip" aria-pressed=${h===i} onClick=${()=>setH(h===i?null:i)}>${x[0]}</button>`)}</div>
+<b>What do you need?</b><div class="chips" style="margin-top:8px">${NEED.map((x,i)=>html`<button key=${x[0]} class="chip" aria-pressed=${n===i} onClick=${()=>setN(n===i?null:i)}>${x[0]}</button>`)}</div>
+${res.length?html`<div><b>Suggested services</b><div style="margin-top:8px">${res.map(s=>html`<${Row} key=${s.id} s=${s} cur=${go.cur} open=${go.open}/>`)}</div></div>`:html`<p style="margin:0;color:var(--mute)">Choose an option above to see matching services. Nothing yet? <a href="#contact">Tell us about your project</a>.</p>`}</div>`}
+
+const Row=({s,cur,open})=>html`<button class="svc" onClick=${()=>open(s)}><span>${s.name}<span class="tag">${PILLARS[s.cat][0]}</span></span><${Price} s=${s} cur=${cur}/></button>`;
+
+function Services({cur,cat,setCat,pick}){const [q,setQ]=useState("");const [sel,setSel]=useState(null);
+useEffect(()=>{const k=e=>e.key==="Escape"&&setSel(null);addEventListener("keydown",k);return()=>removeEventListener("keydown",k)},[]);
+const list=S.filter(s=>(cat==="all"||s.cat===cat)&&s.name.toLowerCase().includes(q.toLowerCase()));
+return html`<section class="sec"><div class="w"><h1 style="font-size:clamp(2rem,5vw,3rem)">Services</h1><p>These are starting prices. “From” means the final price depends on the size of the job, and bigger projects get a quote. New to the jargon? ESG stands for environmental, social and governance: how an organisation treats people and the planet.</p>
+<${Finder} go=${{cur,open:setSel}}/>
+<h2>Service catalogue</h2><input type="search" aria-label="Search services" placeholder="Search services" value=${q} onInput=${e=>setQ(e.target.value)} style="margin-bottom:14px"/>
+<div class="chips">${[["all","All"],...Object.entries(PILLARS).map(([k,v])=>[k,v[0]])].map(([k,l])=>html`<button key=${k} class="chip" aria-pressed=${cat===k} onClick=${()=>setCat(k)}>${l}</button>`)}</div>
+${list.length?list.map(s=>html`<${Row} key=${s.id} s=${s} cur=${cur} open=${setSel}/>`):html`<p>No services match “${q}”. Try a shorter word, or <a href="#contact">ask us for a custom quote</a>.</p>`}</div>
+${sel&&html`<div class="ov" onClick=${()=>setSel(null)}><div class="dlg" role="dialog" aria-modal="true" aria-label=${sel.name} onClick=${e=>e.stopPropagation()}><span class="tag">${PILLARS[sel.cat][0]}</span><h2 style="font-size:1.5rem">${sel.name}</h2><${Price} s=${sel} cur=${cur}/>
+<p style="margin-top:12px"><b>You provide:</b> ${PILLARS[sel.cat][2]}</p><p><b>We deliver:</b> ${PILLARS[sel.cat][3]}</p><p style="color:var(--mute);font-size:.9rem">Scope and revision limits are agreed before work starts.${sel.from?" Final price depends on scope.":""}</p>
+<div class="row" style="margin-top:0"><a class="btn" href="#contact" onClick=${()=>{pick(sel.name);setSel(null)}}>Request this service</a><button class="btn o" onClick=${()=>setSel(null)}>Close</button></div></div></div>`}</section>`}
+
+function Pricing({cur,pick}){return html`<section class="sec"><div class="w"><h1 style="font-size:clamp(2rem,5vw,3rem)">Pricing</h1>
+<p>You get the same quality at every level. What changes is how much work is involved and how fast you need it. ${cur==="USD"?"Prices are in US dollars.":cur==="GBP"?"These are UK prices, set separately for UK clients.":"Prices in this currency are indicative, converted from US dollars."}</p>
+<table><tbody>${TIERS.map(t=>html`<tr key=${t[0]}><th>${t[0]}</th><td>${t[1]}</td><td>${t[2]}</td></tr>`)}</tbody></table>
+<h2 style="margin-top:44px">Packages</h2><div class="grid">${PACKS.map(p=>html`<${Pack} key=${p.name} p=${p} cur=${cur} pick=${pick}/>`)}</div>
+<h2 style="margin-top:44px">Monthly support</h2><div class="grid">${MONTHLY.map(m=>html`<div class="card pk" key=${m[0]}><h3>${m[0]}</h3><div class="price">${money(m[1],cur)}<small> / month</small></div><ul style="margin-top:10px">${m[2].map(i=>html`<li key=${i}>${i}</li>`)}</ul><a class="btn s" href="#contact" onClick=${()=>pick(m[0])}>Ask about this plan</a></div>`)}</div>
+<p style="margin-top:14px;color:var(--mute);font-size:.9rem">Monthly plans exclude full ESG reports, major research, paid advertising, filming, travel and extensive campaign production unless agreed. Outreach plans do not guarantee replies or sales. YOLU does not promise certification, external assurance or regulatory compliance unless specifically contracted.</p></div></section>`}
+
+const Impact=()=>html`<section class="sec"><div class="w"><h1 style="font-size:clamp(2rem,5vw,3rem)">Supporting the work that moves communities forward.</h1>
+<p>Across Africa, organisations, community groups, young people and local initiatives are working on climate action, environmental protection, education, livelihoods and social change. Many lack access to professional reporting, content and storytelling support. YOLU wants to help close that gap.</p>
+<p>YOLU is a professional studio. We value the work, the people doing it and the stories behind it, and we price so that smaller organisations can take part. Our standard prices are set to stay affordable for organisations in Africa, Latin America and grassroots groups.</p>
+<div class="card" style="border-left:6px solid var(--or);margin:8px 0 24px"><h2 style="font-size:1.5rem">When you hire YOLU, you support work on the ground.</h2><p>Each year, YOLU donates to young changemakers in Africa and Latin America so they can carry out impact work in their own communities, including education support and advocacy. We also take part in this work ourselves.</p><p style="margin:0">So your project does two things: it gets your work communicated well, and it helps support people doing important work where they live.</p></div>
+<div class="grid">${[["Smaller packages","Clearly defined deliverables at accessible prices."],["Project-based pricing","Pay for the project, not a retainer."],["Reduced-scope options","Start with the part that matters most."],["Flexible payment","Arrangements agreed before work starts."],["Selected community support","Discounted support for community-led initiatives, case by case."]].map(c=>html`<div class="card" key=${c[0]}><h3>${c[0]}</h3><p style="margin:0;color:var(--mute)">${c[1]}</p></div>`)}</div>
+<p style="margin-top:24px"><a class="btn" href="#contact">Tell us about your project</a></p></div></section>`;
+
+const About=()=>html`<section class="sec"><div class="w"><h1 style="font-size:clamp(2rem,5vw,3rem)">Good work deserves to be communicated well.</h1>
+<p>YOLU is a sustainability, impact reporting and communications studio. We help businesses, organisations and changemakers document what they do, report their impact and turn information into stories people can understand and share.</p>
+<p>Many organisations are doing meaningful work but lack the time, capacity or expertise to communicate it. Some have reports but no content. Some have hours of video but no clips. Some have real impact but have never documented it. YOLU exists to make these services more accessible.</p>
+<p>We work with small businesses, NGOs, social enterprises, climate organisations and larger institutions, in Africa and internationally.</p></div></section>`;
+
+const Process=()=>html`<section class="sec"><div class="w"><h1 style="font-size:clamp(2rem,5vw,3rem)">How we work</h1>
+${[["Tell us what you need","Share your project, goals, materials or challenges."],["Find the right approach","We agree the service, scope and deliverables for your needs and budget."],["We get to work","We research, write, design, edit, report or produce."],["Review together","You give feedback within the agreed revision limits."],["Final delivery","You receive finished work in the agreed formats."]].map((s,i)=>html`<div class="step" key=${s[0]}><b>${i+1}</b><div><h3 style="margin:0">${s[0]}</h3><p style="margin:0;color:var(--mute)">${s[1]}</p></div></div>`)}
+<h2 style="margin-top:44px">Frequently asked questions</h2>${FAQ.map(f=>html`<details key=${f[0]}><summary>${f[0]}</summary><p style="margin:10px 0 0">${f[1]}</p></details>`)}</div></section>`;
+
+function Contact({pre}){const [f,setF]=useState({name:"",email:"",org:"",country:"",service:pre||"",budget:"",timeline:"",desc:"",link:""});const [er,setEr]=useState({});const [st,setSt]=useState("idle");
+const set=k=>e=>setF({...f,[k]:e.target.value});
+async function submit(e){e.preventDefault();const x={};if(!f.name.trim())x.name="Enter your name.";if(!/^\S+@\S+\.\S+$/.test(f.email))x.email="Enter a valid email address.";if(f.desc.trim().length<10)x.desc="Describe the project in at least 10 characters.";setEr(x);if(Object.keys(x).length)return;setSt("sending");
+try{if(CONFIG.formEndpoint){const r=await fetch(CONFIG.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({...f,_subject:"New YOLU inquiry",_cc:CONFIG.formCc,_template:"table"})});if(!r.ok)throw new Error("bad")}else await new Promise(r=>setTimeout(r,500));setSt("ok")}catch(_){setSt("fail")}}
+const wa=CONFIG.whatsapp?"https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("Hello YOLU, I’d like to discuss a project"+(f.service?": "+f.service:"")):null;
+const fld=(k,l,t="text")=>html`<div><label for=${k}>${l}</label><input id=${k} type=${t} value=${f[k]} onInput=${set(k)} aria-invalid=${!!er[k]}/>${er[k]&&html`<p class="er">${er[k]}</p>`}</div>`;
+return html`<section class="sec"><div class="w two"><div><h1 style="font-size:clamp(2rem,5vw,3rem)">Start a project</h1><p>Tell us what you have and what you need. Smaller budgets are welcome. You do not need to book a call to see prices.</p>
+<div class="row"><a class="btn" href=${wa||"#contact"} onClick=${e=>{if(!wa){e.preventDefault();alert("Add your WhatsApp number to CONFIG.whatsapp in the code.")}}}>WhatsApp us</a><a class="btn o" href=${CONFIG.email?"mailto:"+CONFIG.email:"#contact"} onClick=${e=>{if(!CONFIG.email){e.preventDefault();alert("Add your email to CONFIG.email in the code.")}}}>Email us</a></div></div>
+<div>${st==="ok"?html`<div class="ok" role="status"><b>Thank you, ${f.name}.</b><p style="margin:6px 0 0">${CONFIG.formEndpoint?"Your inquiry has been sent. We will reply by email.":"Demo mode: nothing was sent yet. Set CONFIG.formEndpoint to connect this form."}</p></div>`:
+html`<form onSubmit=${submit} noValidate>${fld("name","Name")}${fld("email","Email","email")}${fld("org","Business or organisation")}${fld("country","Country")}
+<label for="service">Service or package</label><select id="service" value=${f.service} onChange=${set("service")}><option value="">Not sure yet</option>${PACKS.map(p=>p.name).concat(MONTHLY.map(m=>m[0]),S.map(s=>s.name)).map(n=>html`<option key=${n}>${n}</option>`)}</select>
+<label for="budget">Budget range</label><select id="budget" value=${f.budget} onChange=${set("budget")}><option value="">Choose a range</option>${BUDGETS.map(b=>html`<option key=${b}>${b}</option>`)}</select>
+${fld("timeline","Timeline")}<div><label for="desc">Project description</label><textarea id="desc" rows="4" value=${f.desc} onInput=${set("desc")} aria-invalid=${!!er.desc}></textarea>${er.desc&&html`<p class="er">${er.desc}</p>`}</div>${fld("link","Link to existing content (optional)","url")}
+${st==="fail"&&html`<div class="bad" role="alert" style="margin-top:14px">The inquiry could not be sent. Check your connection and try again, or contact us by WhatsApp or email.</div>`}
+<button class="btn" style="margin-top:18px" disabled=${st==="sending"}>${st==="sending"?"Sending…":"Send inquiry"}</button></form>`}</div></div></section>`}
+
+const NotFound=()=>html`<section class="sec"><div class="w"><h1>Page not found</h1><p>That page doesn’t exist. Go to the <a href="#home">home page</a> or <a href="#services">browse services</a>.</p></div></section>`;
+
+
+/* ================= YOLU VOICE-TO-CONTENT STUDIO ================= */
+const MAXS=150,MAXB=3*1024*1024;
+const TPL={navy:{bg:"#0A2250",fg:"#FFFFFF",ac:"#F57C1F",mu:"#C5D0EA"},orange:{bg:"#F57C1F",fg:"#0A2250",ac:"#FFFFFF",mu:"#4A1F05"},white:{bg:"#FFFFFF",fg:"#0A2250",ac:"#F57C1F",mu:"#4A5878"}};
+const CTA={t:"Need help communicating your work?",b:"Start a project with YOLU. Good work deserves to be communicated well."};
+/* SAMPLE content is fictional and only used in demo mode */
+const SAMPLE={text:"Last month our community group planted four hundred trees along the river bank near our school. More than sixty volunteers joined us, from students to grandparents. We learned that people show up when the task is clear and the goal is local. Next, we want to track how many trees survive the dry season and share the results openly.",
+gen:{headline:"Four Hundred Trees, One River Bank",intro:"A community group planted four hundred trees along a river bank in a single month. Here is what the effort showed about getting people involved.",sections:[{h:"Who showed up",b:"More than sixty volunteers took part, from students to grandparents, which made the planting a shared local effort."},{h:"What made it work",b:"People joined because the task was clear and the goal was local. A simple job and a visible result brought them together."},{h:"What comes next",b:"The group plans to track how many trees survive the dry season and to share the results openly."}],takeaways:["Clear tasks bring people in.","Local goals build ownership.","Share results openly."],caption:"400 trees, 60+ volunteers, one river bank. Next we track how many survive the dry season.",slides:[{t:"400 trees. One river bank.",b:"What a community group learned in a month."},{t:"60+ volunteers",b:"From students to grandparents."},{t:"Clear tasks work",b:"People show up when the job is simple."},{t:"Local goals matter",b:"A visible result close to home builds ownership."},{t:"What's next?",b:"Tracking survival through the dry season and sharing the results."}],videoHeadline:"400 trees, one river bank"}};
+const dl=(u,n)=>{const a=document.createElement("a");a.href=u;a.download=n;document.body.appendChild(a);a.click();a.remove()};
+const b64=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result.split(",")[1]);f.readAsDataURL(b)});
+async function api(path,body){const r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});let j={};try{j=await r.json()}catch(_){}if(!r.ok)throw new Error(j.error||("The server returned "+r.status+"."));return j}
+function wrap(x,t,px,py,mw,lh){const ws=String(t).split(" ");let l="",y=py;for(const w of ws){const tt=l?l+" "+w:w;if(x.measureText(tt).width>mw&&l){x.fillText(l,px,y);l=w;y+=lh}else l=tt}x.fillText(l,px,y);return y+lh}
+/* Carousel template renderer. Each template is plain data (TPL). To connect Canva later, send canvaPayload() to a Canva Connect autofill endpoint. */
+function drawSlide(c,s,i,n,tp,demo){const x=c.getContext("2d"),W=1080,H=1350;c.width=W;c.height=H;x.fillStyle=tp.bg;x.fillRect(0,0,W,H);
+x.globalAlpha=.14;x.fillStyle=tp.ac;x.beginPath();x.arc(W,0,460,0,7);x.fill();x.beginPath();x.arc(0,H,300,0,7);x.fill();x.globalAlpha=1;
+x.fillStyle=tp.ac;x.fillRect(80,130,120,10);x.fillStyle=tp.fg;x.textBaseline="alphabetic";
+x.font='800 '+(i===0?96:80)+'px "Bricolage Grotesque",system-ui,sans-serif';const y=wrap(x,s.t,80,300,920,i===0?104:90);
+x.fillStyle=tp.mu;x.font='400 44px "Instrument Sans",system-ui,sans-serif';wrap(x,s.b,80,y+40,900,64);
+x.fillStyle=tp.fg;x.font='800 54px "Bricolage Grotesque",sans-serif';x.fillText("YOLU",80,H-90);x.fillStyle=tp.ac;x.fillText(".",196,H-90);
+x.fillStyle=tp.mu;x.font='500 34px "Instrument Sans",sans-serif';x.textAlign="right";x.fillText((i+1)+" / "+n,W-80,H-90);x.textAlign="left";
+if(demo){x.fillStyle=tp.ac;x.font='600 28px "Instrument Sans",sans-serif';x.fillText("SAMPLE DEMO",80,70)}}
+const png=(s,i,n,tp,demo)=>new Promise(r=>{const c=document.createElement("canvas");drawSlide(c,s,i,n,tp,demo);c.toBlob(r)});
+const canvaPayload=(slides,tpl)=>({template:tpl,pages:slides.map((s,i)=>({index:i,title:s.t,body:s.b}))}); /* future: POST to /api/canva */
+function demoBuf(){const AC=window.AudioContext||window.webkitAudioContext,c=new AC(),sr=c.sampleRate,n=sr*8,b=c.createBuffer(1,n,sr),d=b.getChannelData(0);for(let i=0;i<n;i++){const t=i/sr,e=Math.max(0,Math.sin(t*7.3))*Math.max(0,Math.sin(t*2.1+1));d[i]=.35*e*Math.sin(2*Math.PI*(180+60*Math.sin(t*3))*t)}c.close();return b}
+/* Video: draws the real audio's live spectrum on a 9:16 canvas and records canvas + the original audio. */
+async function renderVideo({buf,hl,text,demo,onP}){const AC=window.AudioContext||window.webkitAudioContext,ctx=new AC();await ctx.resume();
+const src=ctx.createBufferSource();src.buffer=buf;const an=ctx.createAnalyser();an.fftSize=128;const dest=ctx.createMediaStreamDestination();src.connect(an);an.connect(dest);
+const c=document.createElement("canvas");c.width=720;c.height=1280;const x=c.getContext("2d"),dur=Math.min(buf.duration,60);
+const ws=text.split(/\s+/).filter(Boolean),per=Math.max(3,Math.ceil(ws.length/Math.max(1,Math.round(dur/3)))),ch=[];for(let i=0;i<ws.length;i+=per)ch.push(ws.slice(i,i+per).join(" "));
+const mime=["video/mp4;codecs=avc1","video/mp4","video/webm;codecs=vp9,opus","video/webm"].find(m=>MediaRecorder.isTypeSupported(m));
+const st=c.captureStream(30);dest.stream.getAudioTracks().forEach(t=>st.addTrack(t));const rec=new MediaRecorder(st,mime?{mimeType:mime}:undefined),parts=[];rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
+const done=new Promise(r=>rec.onstop=r),d=new Uint8Array(an.frequencyBinCount);let t0;
+function frame(){const t=ctx.currentTime-t0;if(t>=dur){rec.stop();try{src.stop()}catch(_){}return}an.getByteFrequencyData(d);
+const g=x.createLinearGradient(0,0,0,1280);g.addColorStop(0,"#0A2250");g.addColorStop(1,"#06142F");x.fillStyle=g;x.fillRect(0,0,720,1280);
+x.globalAlpha=.16;x.fillStyle="#F57C1F";x.beginPath();x.arc(720,0,380,0,7);x.fill();x.globalAlpha=1;
+x.fillStyle="#fff";x.font='800 52px "Bricolage Grotesque",sans-serif';x.fillText("YOLU",50,100);x.fillStyle="#F57C1F";x.fillText(".",168,100);
+x.fillStyle="#fff";x.font='800 64px "Bricolage Grotesque",sans-serif';wrap(x,hl,50,230,620,72);
+for(let i=0;i<28;i++){const v=d[Math.min(d.length-1,Math.floor(i*d.length/28*.8))]/255,h=14+v*320;x.fillStyle=i%4===0?"#fff":"#F57C1F";x.beginPath();x.roundRect?x.roundRect(46+i*22,640-h/2,13,h,6):x.rect(46+i*22,640-h/2,13,h);x.fill()}
+const cur=ch[Math.min(ch.length-1,Math.floor(t/dur*ch.length))]||"";x.font='600 40px "Instrument Sans",sans-serif';x.fillStyle="rgba(6,20,47,.78)";x.fillRect(30,880,660,220);x.fillStyle="#fff";wrap(x,cur,50,945,620,52);
+x.fillStyle="#C5D0EA";x.font='500 26px "Instrument Sans",sans-serif';x.fillText("Good work deserves to be communicated well.",50,1210);
+if(demo){x.fillStyle="#F57C1F";x.fillText("SAMPLE DEMO (synthetic tone, not speech)",50,1170)}
+onP(t/dur);requestAnimationFrame(frame)}
+t0=ctx.currentTime;rec.start();src.start();frame();await done;ctx.close();return new Blob(parts,{type:(mime||"video/webm").split(";")[0]})}
+
+const SlideCv=({s,i,n,tp,demo})=>{const r=useRef();useEffect(()=>{drawSlide(r.current,s,i,n,TPL[tp],demo)},[s,i,n,tp,demo]);return html`<canvas ref=${r} class="sl" aria-label=${"Slide "+(i+1)}></canvas>`};
+const Loader=({msg})=>html`<div class="pnl" role="status"><div class="ldr"><i></i><i></i><i></i><i></i><i></i></div><p style="margin:0"><b>${msg}</b></p></div>`;
+
+function Carousel({slides,setSlides,demo}){const [tp,setTp]=useState("navy"),all=[...slides,CTA];
+const one=async i=>dl(URL.createObjectURL(await png(all[i],i,all.length,TPL[tp],demo)),"yolu-slide-"+(i+1)+".png");
+const allZip=async()=>{if(!window.JSZip)return alert("The ZIP library didn't load. Please download slides one by one.");const z=new JSZip();for(let i=0;i<all.length;i++)z.file("yolu-slide-"+(i+1)+".png",await png(all[i],i,all.length,TPL[tp],demo));dl(URL.createObjectURL(await z.generateAsync({type:"blob"})),"yolu-carousel.zip")};
+const ed=(i,k)=>e=>setSlides(slides.map((s,j)=>j===i?{...s,[k]:e.target.value}:s));
+return html`<div class="pnl"><div class="chips">${Object.keys(TPL).map(k=>html`<button key=${k} class="chip" aria-pressed=${tp===k} onClick=${()=>setTp(k)}>${k[0].toUpperCase()+k.slice(1)} template</button>`)}<button class="btn s" onClick=${allZip}>Download all (ZIP)</button><button class="btn o s" disabled title="Planned: Canva Connect" >Send to Canva (coming later)</button></div>
+<div class="sg">${all.map((s,i)=>html`<div key=${i}><${SlideCv} s=${s} i=${i} n=${all.length} tp=${tp} demo=${demo}/>${i<slides.length?html`<input aria-label=${"Slide "+(i+1)+" title"} value=${s.t} onInput=${ed(i,"t")} style="margin-top:8px"/><input aria-label=${"Slide "+(i+1)+" text"} value=${s.b} onInput=${ed(i,"b")} style="margin-top:6px"/>`:""}<button class="btn o s" style="margin-top:8px" onClick=${()=>one(i)}>Download slide ${i+1}</button></div>`)}</div></div>`}
+
+function Video({text,hl,setHl,blob,demo}){const [p,setP]=useState(0),[u,setU]=useState(""),[e,setE]=useState(""),[b,setB]=useState(false),[ext,setExt]=useState("webm");
+async function go(){setE("");setU("");setB(true);setP(0);try{if(!window.MediaRecorder)throw new Error("This browser can't record video. Try a recent Chrome, Edge or Safari.");let buf;if(demo)buf=demoBuf();else{const AC=window.AudioContext||window.webkitAudioContext,c=new AC();buf=await c.decodeAudioData(await blob.arrayBuffer());c.close()}
+const o=await renderVideo({buf,hl,text,demo,onP:setP});setU(URL.createObjectURL(o));setExt(o.type.includes("mp4")?"mp4":"webm")}catch(x){setE(x.message||"Video creation failed. This browser may not support the audio file.")}setB(false)}
+return html`<div class="pnl"><label for="vh">Video headline</label><input id="vh" value=${hl} onInput=${e=>setHl(e.target.value)}/>
+<p style="color:var(--mute);font-size:.92rem;margin-top:10px">This video uses your own voice, never AI speech. It is built in your browser while your audio plays silently, so keep this tab open for about as long as your recording (up to 60 seconds). Captions come from your text and are spaced evenly, not matched word by word.</p>
+<button class="btn" onClick=${go} disabled=${b}>${b?"Creating video…":u?"Create again":"Create video"}</button>
+${b&&html`<div class="bar2" style="margin-top:14px"><i style=${{width:Math.round(p*100)+"%"}}></i></div>`}
+${e&&html`<div class="bad" role="alert" style="margin-top:14px">${e}</div>`}
+${u&&html`<div style="margin-top:18px"><video src=${u} controls playsinline></video><p style="margin:10px 0"><button class="btn s" onClick=${()=>dl(u,"yolu-voice-video."+ext)}>Download .${ext}</button></p><p style="color:var(--mute);font-size:.88rem;margin:0">${ext==="mp4"?"MP4 from your browser.":"Your browser produced WebM. True MP4 export needs a rendering service such as Creatomate (not connected yet)."}</p></div>`}</div>`}
+
+function Studio(){
+const [step,setStep]=useState(1),[ph,setPh]=useState("idle"),[blob,setBlob]=useState(null),[au,setAu]=useState(""),[sec,setSec]=useState(0),[ok,setOk]=useState(false),[err,setErr]=useState(""),[text,setText]=useState(""),[tr,setTr]=useState(false),[demo,setDemo]=useState(false),[busy,setBusy]=useState(""),[gen,setGen]=useState(null),[tab,setTab]=useState("article"),[slides,setSlides]=useState([]),[hl,setHl]=useState("");
+const R=useRef({chunks:[]}),cv=useRef();
+useEffect(()=>()=>{clearInterval(R.current.t);cancelAnimationFrame(R.current.raf);R.current.st&&R.current.st.getTracks().forEach(t=>t.stop())},[]);
+function wave(an){const c=cv.current;if(!c)return;const x=c.getContext("2d"),d=new Uint8Array(an.frequencyBinCount);const loop=()=>{an.getByteTimeDomainData(d);c.width=c.clientWidth*2;c.height=160;x.clearRect(0,0,c.width,160);const n=48,w=c.width/n;x.fillStyle="#F57C1F";for(let i=0;i<n;i++){const v=Math.abs(d[Math.floor(i*d.length/n)]-128)/128,h=Math.max(8,v*300);x.beginPath();x.roundRect?x.roundRect(i*w+3,80-h/2,w-6,h,6):x.rect(i*w+3,80-h/2,w-6,h);x.fill()}R.current.raf=requestAnimationFrame(loop)};loop()}
+async function start(){setErr("");if(!ok)return setErr("Please tick the consent box first.");if(!navigator.mediaDevices||!window.MediaRecorder)return setErr("This browser can't record audio. Please upload a file instead.");
+try{const st=await navigator.mediaDevices.getUserMedia({audio:true}),mr=new MediaRecorder(st),AC=window.AudioContext||window.webkitAudioContext,ctx=new AC(),an=ctx.createAnalyser();an.fftSize=256;ctx.createMediaStreamSource(st).connect(an);
+R.current={chunks:[],st,mr};mr.ondataavailable=e=>e.data.size&&R.current.chunks.push(e.data);
+mr.onstop=()=>{const b=new Blob(R.current.chunks,{type:mr.mimeType||"audio/webm"});setBlob(b);setAu(URL.createObjectURL(b));setPh("ready");st.getTracks().forEach(t=>t.stop());cancelAnimationFrame(R.current.raf);clearInterval(R.current.t);ctx.close()};
+mr.start(500);setSec(0);setDemo(false);setPh("rec");wave(an);R.current.t=setInterval(()=>{if(mr.state==="recording")setSec(s=>{if(s+1>=MAXS)mr.stop();return s+1})},1000)}catch(_){setErr("We couldn't use your microphone. Check the browser permission, or upload a file instead.")}}
+function pause(){const mr=R.current.mr;if(ph==="rec"){mr.pause();setPh("pause")}else{mr.resume();setPh("rec")}}
+function stop(){R.current.mr&&R.current.mr.state!=="inactive"&&R.current.mr.stop()}
+function del(){setBlob(null);setAu("");setSec(0);setPh("idle");setText("");setErr("")}
+function up(e){const f=e.target.files[0];e.target.value="";if(!f)return;if(!ok)return setErr("Please tick the consent box first.");if(f.size>MAXB)return setErr("That file is over 3 MB. Please upload a shorter or smaller file.");if(!/audio|webm|mp3|wav|m4a|mp4/i.test(f.type+f.name))return setErr("Please choose an MP3, WAV, M4A or WebM file.");setErr("");setDemo(false);setBlob(f);setAu(URL.createObjectURL(f));setPh("ready")}
+async function transcribe(){setErr("");setBusy("Transcribing your recording…");try{const j=await api("/api/transcribe",{audio:await b64(blob),mime:blob.type,translate:tr,consent:true});setText(j.text||"")}catch(x){setErr(x.message+" Server functions only work after the API files are deployed on Vercel. You can try the demo meanwhile.")}setBusy("")}
+async function generate(){setErr("");setStep(3);setBusy("Writing your article, slides and headline…");try{const g=demo?SAMPLE.gen:await api("/api/generate",{text});setGen(g);setSlides(g.slides||[]);setHl(g.videoHeadline||g.headline);setTab("article");setStep(4)}catch(x){setErr(x.message+" Server functions only work after the API files are deployed on Vercel.");setStep(2)}setBusy("")}
+function demoGo(){setDemo(true);setBlob(null);setAu("");setPh("idle");setText(SAMPLE.text);setErr("");setStep(2)}
+function reset(){del();setDemo(false);setGen(null);setStep(1)}
+const mm=String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0");
+const art=gen&&("# "+gen.headline+"\n\n"+gen.intro+"\n\n"+gen.sections.map(s=>"## "+s.h+"\n\n"+s.b).join("\n\n")+"\n\n## Key takeaways\n\n"+gen.takeaways.map(t=>"- "+t).join("\n")+"\n\nCaption: "+gen.caption);
+return html`<section class="sec stu"><div class="w"><h1 style="font-size:clamp(2rem,5vw,3rem)">Voice-to-Content Studio</h1><p>Talk for a minute about your work. We turn your voice note into an article, a social media carousel and a video.</p>
+<ol class="stp">${["Add your voice","Check the text","Create content","Your content"].map((l,i)=>html`<li key=${l} class=${step===i+1?"on":step>i+1?"dn":""}>${i+1}. ${l}</li>`)}</ol>
+${demo&&html`<div class="demo" role="note"><b>Demo mode.</b> This is made-up example content, not created from a real recording.</div>`}
+${err&&html`<div class="bad" role="alert" style="margin-bottom:14px">${err}</div>`}
+${step===1&&html`<div class="pnl"><div class="grid" style="margin-bottom:16px">${[["Article","A written post with a headline, sections and a caption."],["Carousel","5 to 7 branded slides for Instagram or LinkedIn."],["Video","Your own voice with a moving waveform and captions."]].map(c=>html`<div class="card" key=${c[0]}><h3>${c[0]}</h3><p style="margin:0;color:var(--mute)">${c[1]}</p></div>`)}</div><div class="card"><b>Privacy.</b> Your recording is sent securely to our server and to OpenAI to be turned into text and content. We don’t keep your audio or text. Please don’t record private or confidential information. Limits: ${MAXS/60} minutes and 3 MB.
+<label style="display:flex;gap:10px;align-items:flex-start;font-weight:500;margin-top:10px"><input type="checkbox" style="width:auto;margin-top:4px" checked=${ok} onChange=${e=>setOk(e.target.checked)}/>I’m happy for my recording to be processed this way.</label></div>
+<div class="wavebox" style="margin-top:16px"><canvas ref=${cv} aria-hidden="true"></canvas><div class="tm">${mm}</div></div>
+<div class="row" style="margin-top:14px">${ph==="idle"&&html`<button class="btn" onClick=${start}>● Start recording</button>`}${(ph==="rec"||ph==="pause")&&html`<button class="btn o" onClick=${pause}>${ph==="rec"?"Pause":"Resume"}</button><button class="btn" onClick=${stop}>Stop</button>`}${ph==="ready"&&html`<button class="btn o" onClick=${del}>Delete</button>`}
+<label class="btn o" style="cursor:pointer;margin:0;font-weight:600">Or upload a file<input type="file" accept="audio/mpeg,audio/wav,audio/mp4,audio/x-m4a,audio/webm,.mp3,.wav,.m4a,.webm" hidden onChange=${up}/></label></div>
+${ph==="ready"&&html`<div style="margin-top:16px"><audio controls src=${au} style="width:100%"></audio><p style="margin:12px 0 0"><button class="btn" onClick=${()=>setStep(2)}>Next: turn it into text</button></p></div>`}
+<p style="margin-top:18px;color:var(--mute)">Just looking around? <a href="#studio" onClick=${e=>{e.preventDefault();demoGo()}}><b>No voice note handy? Try a sample</b></a></p></div>`}
+${step===2&&html`<div class="pnl">${busy?html`<${Loader} msg=${busy}/>`:html`<div>${!demo&&!text&&html`<p>We’ll turn your recording into text. You can fix any mistakes before moving on.</p><label style="display:flex;gap:10px;font-weight:500"><input type="checkbox" style="width:auto" checked=${tr} onChange=${e=>setTr(e.target.checked)}/>Translate into English (otherwise we keep your language)</label><p style="margin-top:12px"><button class="btn" onClick=${transcribe}>Turn my recording into text</button></p>`}
+<label for="tx">${demo?"Sample text":"Your text (edit it if needed)"}</label><textarea id="tx" rows="8" value=${text} onInput=${e=>setText(e.target.value)} placeholder="Your text will appear here"></textarea>
+<div class="row"><button class="btn o" onClick=${()=>setStep(1)}>Back</button><button class="btn" disabled=${text.trim().length<20} onClick=${generate}>Create my content</button></div></div>`}</div>`}
+${step===3&&html`<${Loader} msg=${busy||"Working…"}/>`}
+${step===4&&gen&&html`<div class="pnl"><div class="tabs">${[["article","Article"],["carousel","Carousel"],["video","Video"]].map(t=>html`<button key=${t[0]} class="chip" aria-pressed=${tab===t[0]} onClick=${()=>setTab(t[0])}>${t[1]}</button>`)}</div>
+${tab==="article"&&html`<div class="pnl"><h2>${gen.headline}</h2><p>${gen.intro}</p>${gen.sections.map(s=>html`<div key=${s.h}><h3>${s.h}</h3><p>${s.b}</p></div>`)}<h3>Key takeaways</h3><ul>${gen.takeaways.map(t=>html`<li key=${t}>${t}</li>`)}</ul><div class="card"><b>Social caption</b><p style="margin:6px 0 0">${gen.caption}</p></div>
+<div class="row"><button class="btn s" onClick=${()=>dl(URL.createObjectURL(new Blob([art],{type:"text/markdown"})),"yolu-article.md")}>Download article (.md)</button><button class="btn o s" onClick=${()=>navigator.clipboard&&navigator.clipboard.writeText(art)}>Copy text</button></div></div>`}
+${tab==="carousel"&&html`<${Carousel} slides=${slides} setSlides=${setSlides} demo=${demo}/>`}
+${tab==="video"&&html`<${Video} text=${text} hl=${hl} setHl=${setHl} blob=${blob} demo=${demo}/>`}
+<p style="margin-top:28px"><button class="btn o" onClick=${reset}>Start another project</button></p></div>`}
+</div></section>`}
+
+
+/* ===== 3D hero: a glossy orange sound wave flowing into three navy content cards (Article, Carousel, Video) ===== */
+function Scene3D(){const box=useRef();
+useEffect(()=>{let stop=()=>{},poll;
+const go=()=>{const T=window.THREE,el=box.current;if(!T||!el)return;let ren;try{ren=new T.WebGLRenderer({antialias:true,alpha:true})}catch(_){return}
+try{const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;ren.setPixelRatio(Math.min(window.devicePixelRatio||1,2));el.appendChild(ren.domElement);ren.domElement.style.cssText="width:100%;height:100%;display:block";
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(35,1.5,.1,50);cam.position.set(0,0,11);
+sc.add(new T.AmbientLight(0xffffff,.75));const dl=new T.DirectionalLight(0xffffff,1.1);dl.position.set(4,6,8);sc.add(dl);const pl=new T.PointLight(0xF57C1F,1.3,30);pl.position.set(-5,-2,5);sc.add(pl);
+const G=new T.Group();sc.add(G);
+const om=new T.MeshPhysicalMaterial({color:0xF57C1F,roughness:.25,metalness:.05,clearcoat:1,clearcoatRoughness:.15}),bars=[];
+for(let i=0;i<9;i++){const g=new T.Group(),c=new T.Mesh(new T.CylinderGeometry(.16,.16,1,24),om),a=new T.Mesh(new T.SphereGeometry(.16,24,16),om),b=new T.Mesh(a.geometry,om);g.add(c,a,b);g.position.set(-4.5+i*.42,0,0);G.add(g);bars.push({c,a,b})}
+const face=(k)=>{const c=document.createElement("canvas");c.width=260;c.height=360;const x=c.getContext("2d");x.fillStyle="#0A2250";x.fillRect(0,0,260,360);x.fillStyle="#F57C1F";x.fillRect(24,28,56,7);x.fillStyle="#fff";x.font='700 40px "Bricolage Grotesque",system-ui,sans-serif';x.fillText(k,24,100);
+x.fillStyle="rgba(255,255,255,.55)";if(k==="Article"){for(let i=0;i<6;i++)x.fillRect(24,140+i*30,i%3===2?120:210,10)}else if(k==="Carousel"){for(let i=0;i<3;i++){x.fillStyle=i===0?"#F57C1F":"rgba(255,255,255,.55)";x.fillRect(24+i*72,150,62,150)}}else{x.fillStyle="#F57C1F";x.beginPath();x.moveTo(100,160);x.lineTo(100,280);x.lineTo(200,220);x.fill();x.fillStyle="rgba(255,255,255,.55)";x.fillRect(24,320,210,8)}
+return new T.CanvasTexture(c)};
+const side=new T.MeshPhysicalMaterial({color:0x0A2250,roughness:.35,clearcoat:.8}),cards=[],base=[.5,-.15,.5],xs=[.5,2.1,3.7];
+["Article","Carousel","Video"].forEach((k,i)=>{const fm=new T.MeshPhysicalMaterial({map:face(k),roughness:.3,clearcoat:.8}),m=new T.Mesh(new T.BoxGeometry(1.3,1.8,.1),[side,side,side,side,fm,side]);m.position.set(xs[i],base[i],0);G.add(m);cards.push(m)});
+const pm=new T.MeshBasicMaterial({color:0xffffff}),pts=[];for(let i=0;i<18;i++){const m=new T.Mesh(new T.SphereGeometry(.05,10,8),i%2?pm:om);G.add(m);pts.push({m,k:i%3,o:i/18})}
+const mouse={x:0,y:0},mv=e=>{const r=el.getBoundingClientRect();mouse.x=Math.max(-1,Math.min(1,((e.clientX-r.left)/r.width-.5)*2));mouse.y=Math.max(-1,Math.min(1,((e.clientY-r.top)/r.height-.5)*2))};addEventListener("pointermove",mv);
+const rs=()=>{const w=el.clientWidth||300,h=el.clientHeight||200;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};rs();const ro=window.ResizeObserver?new ResizeObserver(rs):null;ro&&ro.observe(el);
+let vis=true;const io=window.IntersectionObserver?new IntersectionObserver(e=>{vis=e[0].isIntersecting}):null;io&&io.observe(el);
+const draw=t=>{bars.forEach((b,i)=>{const h=.5+.9*Math.abs(Math.sin(t*1.6+i*.7))*(.6+.4*Math.sin(t*.7+i));b.c.scale.y=h;b.a.position.y=h/2;b.b.position.y=-h/2});
+cards.forEach((m,i)=>{m.position.y=base[i]+Math.sin(t+i*1.4)*.12;m.rotation.y=-.35+Math.sin(t*.6+i)*.12+mouse.x*.25;m.rotation.x=mouse.y*.12});
+pts.forEach(q=>{const u=(t*.35+q.o)%1,tx=xs[q.k],ty=base[q.k];q.m.position.set(-.9+(tx+.9)*u,Math.sin(u*Math.PI)*.4*(q.k-1)+ty*u,.2);q.m.scale.setScalar(Math.sin(u*Math.PI))});
+G.rotation.y=mouse.x*.1;G.rotation.x=mouse.y*.05;ren.render(sc,cam)};
+let raf;const loop=ms=>{if(vis&&!document.hidden)draw(ms/1000);raf=requestAnimationFrame(loop)};
+if(reduce)draw(1.2);else raf=requestAnimationFrame(loop);
+stop=()=>{cancelAnimationFrame(raf);removeEventListener("pointermove",mv);ro&&ro.disconnect();io&&io.disconnect();ren.dispose();ren.domElement.remove()}}catch(_){try{ren.domElement.remove()}catch(e){}}};
+if(window.THREE)go();else{let n=0;poll=setInterval(()=>{if(window.THREE){clearInterval(poll);go()}else if(++n>40)clearInterval(poll)},250)}
+return()=>{clearInterval(poll);stop()}},[]);
+return html`<div class="scn" ref=${box} aria-hidden="true"></div>`}
+
+function App(){const hp=()=>location.hash.slice(1)||"home";const [page,setPage]=useState(hp());const [cur,setCur]=useState("USD");const [cat,setCat]=useState("all");const [pre,setPre]=useState("");const [open,setOpen]=useState(false);const [,tk]=useState(0);
+useEffect(()=>{fetch("https://open.er-api.com/v6/latest/USD").then(r=>r.json()).then(j=>{if(j&&j.rates){CURS.forEach(c=>{if(c[0]!=="GBP"&&j.rates[c[0]])CONFIG.rates[c[0]]=j.rates[c[0]]});tk(x=>x+1)}}).catch(()=>{})},[]);
+useEffect(()=>{const h=()=>{setPage(hp());setOpen(false);scrollTo(0,0)};addEventListener("hashchange",h);return()=>removeEventListener("hashchange",h)},[]);
+useEffect(()=>{if(!("IntersectionObserver" in window))return;const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll(".card,.step,.svc,.fnd,details").forEach(n=>{if(!n.classList.contains("in")){n.classList.add("rv");io.observe(n)}});return()=>io.disconnect()});
+const view={home:html`<${Home} cur=${cur} setCat=${setCat} pick=${setPre}/>`,services:html`<${Services} cur=${cur} cat=${cat} setCat=${setCat} pick=${setPre}/>`,pricing:html`<${Pricing} cur=${cur} pick=${setPre}/>`,impact:html`<${Impact}/>`,about:html`<${About}/>`,process:html`<${Process}/>`,contact:html`<${Contact} key=${pre} pre=${pre}/>`,studio:html`<${Studio}/>`}[page]||html`<${NotFound}/>`;
+return html`<header><div class="w bar"><a class="logo" href="#home" aria-label="YOLU home">YOLU<i>.</i></a>
+<select class="cur" aria-label="Currency" value=${cur} onChange=${e=>setCur(e.target.value)}>${CURS.map(c=>html`<option key=${c[0]} value=${c[0]}>${c[0]}${c[0]==="GBP"?" · UK":""}</option>`)}</select>
+<button class="burger" aria-expanded=${open} aria-controls="nav" onClick=${()=>setOpen(!open)}>${open?"Close":"Menu"}</button>
+<nav id="nav" class=${open?"open":""} aria-label="Main">${PAGES.map(p=>html`<a key=${p[0]} href=${"#"+p[0]} aria-current=${page===p[0]?"page":undefined}>${p[1]}</a>`)}</nav></div></header>
+<main>${view}</main>
+<footer><div class="w"><b style="color:#fff;font-size:1.1rem">YOLU</b><p style="margin:6px 0 14px">Good work deserves to be communicated well.</p>${PAGES.map(p=>html`<a key=${p[0]} href=${"#"+p[0]}>${p[1]}</a>`)}<p style="margin-top:14px">Prices are starting prices in US dollars. Other currencies are indicative; GBP is UK pricing. <a href="https://www.exchangerate-api.com">Rates by ExchangeRate-API</a></p></div></footer>`}
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App}/>`);
+</script></body></html>
